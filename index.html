@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHX FOOTBALL 1993</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:#c62828;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+nav{
+    background:#000;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    height:70vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.7)
+    );
+}
+
+.hero h2{
+    font-size:4rem;
+    color:#ff4d4d;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:#c62828;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+section{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:#1f1f1f;
+    padding:25px;
+    border-radius:10px;
+    flex:1;
+    min-width:250px;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>PHX FOOTBALL 1993</h1>
+    <p>1993년 창단 미식축구 동아리</p>
+</header>
+
+<nav>
+    <a href="#">팀 소개</a>
+    <a href="#">선수단</a>
+    <a href="#">경기기록</a>
+    <a href="#">명예의 전당</a>
+    <a href="#">커뮤니티</a>
+    <a href="#">공지사항</a>
+</nav>
+
+<div class="hero">
+    <h2>PHOENIX</h2>
+    <p>대한민국 대학 미식축구의 전통을 이어가다.</p>
+    <a class="btn" href="#">신입부원 모집</a>
+</div>
+
+<section>
+    <h2>팀 정보</h2>
+    <br>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>창단일</h3>
+            <p>1993년 3월 1일</p>
+        </div>
+
+        <div class="card">
+            <h3>종목</h3>
+            <p>미식축구</p>
+        </div>
+
+        <div class="card">
+            <h3>팀명</h3>
+            <p>PHX (Phoenix)</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>최근 공지사항</h2>
+    <br>
+    <div class="card">
+        연습 일정 및 신입부원 모집 공지를 확인하세요.
+    </div>
+</section>
+
+<section>
+    <h2>최근 경기 결과</h2>
+    <br>
+    <div class="card">
+        경기 결과가 표시됩니다.
+    </div>
+</section>
+
+<footer>
+    © 2026 PHX FOOTBALL 1993
+</footer>
+
+</body>
+</html>
