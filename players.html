@@ -104,12 +104,77 @@ h1{
 .overlay p{
     margin:4px 0;
 }
+/* 선수단 상단 메뉴 */
+.roster-nav{
+    background:#000;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:18px 30px;
+}
 
+/* 메뉴 6개 */
+.roster-menu{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.roster-menu a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.roster-menu a:hover{
+    color:#d32f2f;
+}
+
+/* 홈 버튼 */
+.home-btn{
+    background:#c62828;
+    color:white;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:8px;
+    font-weight:bold;
+    white-space:nowrap;
+}
+
+.home-btn:hover{
+    background:#a91f1f;
+}
+
+@media(max-width:768px){
+    .roster-nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .roster-menu{
+        justify-content:center;
+        gap:15px;
+    }
+}
 </style>
 
 </head>
 <body>
+<nav class="roster-nav">
+    <div class="roster-menu">
+        <a href="history.html">팀 소개</a>
+        <a href="players.html">선수단</a>
+        <a href="records.html">경기기록</a>
+        <a href="halloffame.html">명예의 전당</a>
+        <a href="community.html">커뮤니티</a>
+        <a href="notice.html">공지사항</a>
+    </div>
 
+    <a href="index.html" class="home-btn">🏠 HOME</a>
+</nav>
 <header>
     <h1>PHOENIX ROSTER</h1>
 </header>
