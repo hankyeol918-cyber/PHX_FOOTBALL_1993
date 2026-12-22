@@ -159,11 +159,53 @@ h1{
         gap:15px;
     }
 }
+/* 좌측 상단 PHX 로고 */
+.roster-logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+
+.roster-logo img{
+    height:50px;
+    width:auto;
+    display:block;
+}
+
+/* PC에서 메뉴를 오른쪽으로 정렬 */
+.roster-menu{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+/* 모바일 화면 */
+@media(max-width:768px){
+    .roster-nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .roster-menu{
+        justify-content:center;
+        gap:15px;
+    }
+}    
 </style>
 
 </head>
 <body>
 <nav class="roster-nav">
+
+    <!-- 좌측 PHX 로고: 클릭하면 홈으로 이동 -->
+    <a href="index.html" class="roster-logo" aria-label="홈으로 이동">
+        <img src="피닉스 마크.png" alt="PHX 로고">
+    </a>
+
+    <!-- 상단 메뉴 -->
     <div class="roster-menu">
         <a href="history.html">팀 소개</a>
         <a href="players.html">선수단</a>
@@ -173,7 +215,6 @@ h1{
         <a href="notice.html">공지사항</a>
     </div>
 
-    <a href="index.html" class="home-btn">🏠 HOME</a>
 </nav>
 <header>
     <h1>PHOENIX ROSTER</h1>
